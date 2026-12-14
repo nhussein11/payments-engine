@@ -15,6 +15,7 @@ struct Row {
     #[serde(rename = "type")]
     kind: Kind,
     client: u16,
+    tx: u32,
     // Text, because the csv crate passes decimals through f64 and loses digits.
     amount: Option<String>,
 }
@@ -23,6 +24,7 @@ struct Row {
 #[serde(rename_all = "lowercase")]
 enum Kind {
     Deposit,
+    Withdrawal,
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
@@ -35,7 +37,11 @@ fn main() -> Result<(), Box<dyn Error>> {
 
     let mut engine = Engine::default();
     for row in reader.deserialize() {
-        engine.apply(to_transaction(row?)?);
+        let row: Row = row?;
+        let tx = row.tx;
+        if let Err(rejection) = engine.apply(to_transaction(row)?) {
+            eprintln!("transaction {tx} rejected: {rejection}");
+        }
     }
 
     write_accounts(&engine, io::stdout())?;
@@ -46,6 +52,7 @@ fn to_transaction(row: Row) -> Result<Transaction, &'static str> {
     let amount = row.amount.as_deref().and_then(parse_amount);
     let action = match row.kind {
         Kind::Deposit => Action::Deposit(amount.ok_or("invalid amount")?),
+        Kind::Withdrawal => Action::Withdrawal(amount.ok_or("invalid amount")?),
     };
     Ok(Transaction {
         client: row.client,
