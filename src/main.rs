@@ -1,6 +1,7 @@
 mod engine;
 
 use std::error::Error;
+use std::process::ExitCode;
 use std::{env, io};
 
 use csv::StringRecord;
@@ -31,7 +32,18 @@ enum Kind {
     Chargeback,
 }
 
-fn main() -> Result<(), Box<dyn Error>> {
+fn main() -> ExitCode {
+    match run() {
+        Ok(()) => ExitCode::SUCCESS,
+        Err(error) => {
+            eprintln!("error: {error}");
+            ExitCode::FAILURE
+        }
+    }
+}
+
+/// Skips bad rows, but stops on a failed read: partial balances would look final.
+fn run() -> Result<(), Box<dyn Error>> {
     let path = env::args_os()
         .nth(1)
         .ok_or("usage: payments-engine <transactions.csv>")?;
@@ -43,11 +55,24 @@ fn main() -> Result<(), Box<dyn Error>> {
     let headers = reader.headers()?.clone();
 
     let mut engine = Engine::default();
-    for record in reader.records() {
-        let transaction = parse_transaction(&record?, &headers)?;
-        let tx = transaction.tx;
-        if let Err(rejection) = engine.apply(transaction) {
-            eprintln!("transaction {tx} rejected: {rejection}");
+    for (index, record) in reader.records().enumerate() {
+        let row = index + 1;
+        let record = match record {
+            Ok(record) => record,
+            Err(error) if error.is_io_error() => return Err(error.into()),
+            Err(error) => {
+                eprintln!("row {row} skipped: {error}");
+                continue;
+            }
+        };
+        match parse_transaction(&record, &headers) {
+            Err(error) => eprintln!("row {row} skipped: {error}"),
+            Ok(transaction) => {
+                let tx = transaction.tx;
+                if let Err(rejection) = engine.apply(transaction) {
+                    eprintln!("row {row} rejected: transaction {tx}: {rejection}");
+                }
+            }
         }
     }
 
