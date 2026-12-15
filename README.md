@@ -19,7 +19,7 @@ Messages about skipped rows and rejected transactions go to stderr, so stdout ho
 - A dispute, resolve, or chargeback is rejected if the deposit does not exist, belongs to another client, or is in the wrong state. A resolved deposit can be disputed again.
 - A chargeback locks the account. A locked account rejects every later transaction, including resolves and chargebacks of other open disputes.
 - A deposit that reuses the ID of a stored deposit is rejected. Withdrawal IDs are not stored, so duplicates among them are not detected.
-- Rows with a parse error, a missing or negative amount, more than four decimal places, or too many fields are skipped. The amount column of a dispute, resolve, or chargeback is ignored.
+- Rows with a parse error, a missing or negative amount, a non-zero digit after the fourth decimal place, or too many fields are skipped. The amount column of a dispute, resolve, or chargeback is ignored.
 - Every valid row creates the client's account, even if the transaction is rejected.
 - The header must be `type,client,tx,amount`, and transaction types are lowercase.
 

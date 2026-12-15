@@ -61,7 +61,7 @@ fn run() -> Result<(), Box<dyn Error>> {
 
     let mut engine = Engine::default();
     let mut record = StringRecord::new();
-    for row in 1.. {
+    for row in 1_u64.. {
         match reader.read_record(&mut record) {
             Ok(true) => {}
             Ok(false) => break,
@@ -137,6 +137,7 @@ mod tests {
     fn parses_amounts_exactly() {
         assert_eq!(parse_amount("1.5"), Some(15_000));
         assert_eq!(parse_amount("0.0001"), Some(1));
+        assert_eq!(parse_amount("1.23450"), Some(12_345));
         assert_eq!(
             parse_amount("9007199254740.9931"),
             Some(90_071_992_547_409_931)
