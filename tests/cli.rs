@@ -1,6 +1,7 @@
+use std::fs;
 use std::process::{Command, Output};
 
-fn run(path: &str) -> Output {
+fn run(path: impl AsRef<std::ffi::OsStr>) -> Output {
     Command::new(env!("CARGO_BIN_EXE_payments-engine"))
         .arg(path)
         .output()
@@ -11,17 +12,26 @@ fn text(bytes: Vec<u8>) -> String {
     String::from_utf8(bytes).unwrap()
 }
 
+/// Each folder in tests/data/cases holds an input.csv and the expected.csv written by hand.
 #[test]
-fn prints_final_balances_and_reports_rejections() {
-    let output = run("tests/data/transactions.csv");
+fn every_case_prints_its_expected_balances() {
+    let mut cases = 0;
+    for entry in fs::read_dir("tests/data/cases").unwrap() {
+        let case = entry.unwrap().path();
+        let output = run(case.join("input.csv"));
+        let expected = fs::read_to_string(case.join("expected.csv")).unwrap();
 
-    assert!(output.status.success());
-    assert_eq!(
-        text(output.stdout),
-        "client,available,held,total,locked\n\
-         1,0.6234,0.0000,0.6234,false\n\
-         2,0.0000,0.0000,0.0000,true\n"
-    );
+        assert!(output.status.success(), "{}", case.display());
+        assert_eq!(text(output.stdout), expected, "{}", case.display());
+        cases += 1;
+    }
+    assert!(cases > 0);
+}
+
+#[test]
+fn reports_each_rejection() {
+    let output = run("tests/data/cases/mixed/input.csv");
+
     assert_eq!(
         text(output.stderr),
         "row 5 rejected: transaction 5: insufficient funds\n\
@@ -31,15 +41,9 @@ fn prints_final_balances_and_reports_rejections() {
 }
 
 #[test]
-fn skips_bad_rows_and_reports_each_one() {
-    let output = run("tests/data/bad_rows.csv");
+fn reports_each_skipped_row() {
+    let output = run("tests/data/cases/bad_rows/input.csv");
 
-    assert!(output.status.success());
-    assert_eq!(
-        text(output.stdout),
-        "client,available,held,total,locked\n\
-         1,7.5000,0.0000,7.5000,false\n"
-    );
     let stderr = text(output.stderr);
     for row in 2..=7 {
         assert!(stderr.contains(&format!("row {row} skipped")), "{stderr}");
