@@ -187,6 +187,17 @@ mod tests {
     }
 
     #[test]
+    fn held_funds_cannot_be_withdrawn() {
+        let mut engine = Engine::default();
+        apply(&mut engine, 1, 1, Deposit(10)).unwrap();
+        apply(&mut engine, 1, 1, Dispute).unwrap();
+
+        let rejected = apply(&mut engine, 1, 2, Withdrawal(1));
+        assert_eq!(rejected, Err(Rejection::InsufficientFunds));
+        assert_eq!(balances(&engine, 1), (0, 10));
+    }
+
+    #[test]
     fn rejected_withdrawal_creates_an_empty_account() {
         let mut engine = Engine::default();
         let rejected = apply(&mut engine, 9, 1, Withdrawal(1));
