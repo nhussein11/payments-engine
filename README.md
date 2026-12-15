@@ -34,4 +34,4 @@ Messages about skipped rows and rejected transactions go to stderr, so stdout ho
 
 ## AI disclosure
 
-I built this with Claude Code (Claude Opus 5.5). Claude explained the problem, questioned my decisions, and wrote the code one requirement at a time. I made each decision first, and explained each part of the code back before the next one. Claude and OpenAI Codex reviewed the design and the final code in read-only mode. The full transcripts are provided separately.
+I built this with Claude Code (Claude Opus 5.5). Claude explained the problem, questioned my decisions, and wrote the code one requirement at a time. I made each decision first, and explained each part of the code back before the next one. Claude and OpenAI Codex reviewed the design and the final code in read-only mode. Gemini, through the agy CLI, reviewed the wording of this README and `DECISIONS.md`. The full transcripts are provided separately.
