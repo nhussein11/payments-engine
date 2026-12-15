@@ -3,6 +3,7 @@ mod engine;
 use std::error::Error;
 use std::{env, io};
 
+use csv::StringRecord;
 use rust_decimal::Decimal;
 use serde::Deserialize;
 
@@ -25,6 +26,8 @@ struct Row {
 enum Kind {
     Deposit,
     Withdrawal,
+    Dispute,
+    Resolve,
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
@@ -33,13 +36,16 @@ fn main() -> Result<(), Box<dyn Error>> {
         .ok_or("usage: payments-engine <transactions.csv>")?;
     let mut reader = csv::ReaderBuilder::new()
         .trim(csv::Trim::All)
+        // Disputes and resolves may omit the empty amount and its comma.
+        .flexible(true)
         .from_path(path)?;
+    let headers = reader.headers()?.clone();
 
     let mut engine = Engine::default();
-    for row in reader.deserialize() {
-        let row: Row = row?;
-        let tx = row.tx;
-        if let Err(rejection) = engine.apply(to_transaction(row)?) {
+    for record in reader.records() {
+        let transaction = parse_transaction(&record?, &headers)?;
+        let tx = transaction.tx;
+        if let Err(rejection) = engine.apply(transaction) {
             eprintln!("transaction {tx} rejected: {rejection}");
         }
     }
@@ -48,14 +54,27 @@ fn main() -> Result<(), Box<dyn Error>> {
     Ok(())
 }
 
-fn to_transaction(row: Row) -> Result<Transaction, &'static str> {
-    let amount = row.amount.as_deref().and_then(parse_amount);
+fn parse_transaction(
+    record: &StringRecord,
+    headers: &StringRecord,
+) -> Result<Transaction, Box<dyn Error>> {
+    if record.len() > headers.len() {
+        return Err("too many fields".into());
+    }
+    let row: Row = record.deserialize(Some(headers))?;
+    let amount = || {
+        let text = row.amount.as_deref();
+        text.and_then(parse_amount).ok_or("invalid amount")
+    };
     let action = match row.kind {
-        Kind::Deposit => Action::Deposit(amount.ok_or("invalid amount")?),
-        Kind::Withdrawal => Action::Withdrawal(amount.ok_or("invalid amount")?),
+        Kind::Deposit => Action::Deposit(amount()?),
+        Kind::Withdrawal => Action::Withdrawal(amount()?),
+        Kind::Dispute => Action::Dispute,
+        Kind::Resolve => Action::Resolve,
     };
     Ok(Transaction {
         client: row.client,
+        tx: row.tx,
         action,
     })
 }
@@ -103,5 +122,16 @@ mod tests {
         for text in ["", "abc", "-5", "1.23456", "1844674407370955.1616"] {
             assert_eq!(parse_amount(text), None, "{text}");
         }
+    }
+
+    #[test]
+    fn checks_the_number_of_fields() {
+        let headers = StringRecord::from(vec!["type", "client", "tx", "amount"]);
+        let is_valid = |fields| parse_transaction(&StringRecord::from(fields), &headers).is_ok();
+
+        assert!(is_valid(vec!["dispute", "1", "1"]));
+        assert!(is_valid(vec!["dispute", "1", "1", ""]));
+        assert!(!is_valid(vec!["deposit", "1", "1"]));
+        assert!(!is_valid(vec!["deposit", "1", "1", "1", "000"]));
     }
 }

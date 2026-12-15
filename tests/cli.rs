@@ -12,10 +12,11 @@ fn prints_final_balances_and_reports_rejections() {
         String::from_utf8(output.stdout).unwrap(),
         "client,available,held,total,locked\n\
          1,0.6234,0.0000,0.6234,false\n\
-         2,2.0000,0.0000,2.0000,false\n"
+         2,0.0000,2.0000,2.0000,false\n"
     );
     assert_eq!(
         String::from_utf8(output.stderr).unwrap(),
-        "transaction 5 rejected: insufficient funds\n"
+        "transaction 5 rejected: insufficient funds\n\
+         transaction 2 rejected: the client has no deposit with this ID\n"
     );
 }
