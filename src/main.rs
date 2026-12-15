@@ -13,13 +13,13 @@ use engine::{Action, Engine, Transaction};
 const DECIMAL_PLACES: u32 = 4;
 
 #[derive(Deserialize)]
-struct Row {
+struct Row<'a> {
     #[serde(rename = "type")]
     kind: Kind,
     client: u16,
     tx: u32,
     // Text, because the csv crate passes decimals through f64 and loses digits.
-    amount: Option<String>,
+    amount: Option<&'a str>,
 }
 
 #[derive(Deserialize)]
@@ -55,16 +55,17 @@ fn run() -> Result<(), Box<dyn Error>> {
     let headers = reader.headers()?.clone();
 
     let mut engine = Engine::default();
-    for (index, record) in reader.records().enumerate() {
-        let row = index + 1;
-        let record = match record {
-            Ok(record) => record,
+    let mut record = StringRecord::new();
+    for row in 1.. {
+        match reader.read_record(&mut record) {
+            Ok(true) => {}
+            Ok(false) => break,
             Err(error) if error.is_io_error() => return Err(error.into()),
             Err(error) => {
                 eprintln!("row {row} skipped: {error}");
                 continue;
             }
-        };
+        }
         match parse_transaction(&record, &headers) {
             Err(error) => eprintln!("row {row} skipped: {error}"),
             Ok(transaction) => {
@@ -88,10 +89,7 @@ fn parse_transaction(
         return Err("too many fields".into());
     }
     let row: Row = record.deserialize(Some(headers))?;
-    let amount = || {
-        let text = row.amount.as_deref();
-        text.and_then(parse_amount).ok_or("invalid amount")
-    };
+    let amount = || row.amount.and_then(parse_amount).ok_or("invalid amount");
     let action = match row.kind {
         Kind::Deposit => Action::Deposit(amount()?),
         Kind::Withdrawal => Action::Withdrawal(amount()?),

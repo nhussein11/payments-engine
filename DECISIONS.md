@@ -14,6 +14,7 @@
 ## Limits
 
 - Memory grows with the number of deposits: 10 million deposits used 841 MB. Rows are streamed: the same file with 3 clients used 1.9 MB before deposits were stored.
+- Time grows linearly with the number of rows. On a laptop, 40 million rows (1.27 GB) took 15.7 s, about 2.5 million rows per second.
 - A header with the wrong column names skips every row and exits with code 0.
 
 ## Scaling to many concurrent streams
