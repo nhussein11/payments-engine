@@ -28,6 +28,7 @@ enum Kind {
     Withdrawal,
     Dispute,
     Resolve,
+    Chargeback,
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
@@ -71,6 +72,7 @@ fn parse_transaction(
         Kind::Withdrawal => Action::Withdrawal(amount()?),
         Kind::Dispute => Action::Dispute,
         Kind::Resolve => Action::Resolve,
+        Kind::Chargeback => Action::Chargeback,
     };
     Ok(Transaction {
         client: row.client,

@@ -14,10 +14,12 @@ pub enum Action {
     Withdrawal(u64),
     Dispute,
     Resolve,
+    Chargeback,
 }
 
 #[derive(Debug, PartialEq)]
 pub enum Rejection {
+    AccountLocked,
     DuplicateDeposit,
     InsufficientFunds,
     UnknownDeposit,
@@ -28,6 +30,7 @@ pub enum Rejection {
 impl fmt::Display for Rejection {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
         f.write_str(match self {
+            Self::AccountLocked => "the account is locked",
             Self::DuplicateDeposit => "a deposit with this ID already exists",
             Self::InsufficientFunds => "insufficient funds",
             Self::UnknownDeposit => "the client has no deposit with this ID",
@@ -67,6 +70,9 @@ impl Engine {
         let Transaction { client, tx, action } = transaction;
         let account = self.accounts.entry(client).or_default();
         let deposit = self.deposits.get_mut(&tx);
+        if account.locked {
+            return Err(Rejection::AccountLocked);
+        }
 
         match action {
             Action::Deposit(amount) => {
@@ -107,6 +113,15 @@ impl Engine {
                 deposit.disputed = false;
                 account.held -= i128::from(deposit.amount);
                 account.available += i128::from(deposit.amount);
+            }
+            // The deposit stays disputed: the lock rejects anything that refers to it.
+            Action::Chargeback => {
+                let deposit = owned_by(client, deposit)?;
+                if !deposit.disputed {
+                    return Err(Rejection::NotDisputed);
+                }
+                account.held -= i128::from(deposit.amount);
+                account.locked = true;
             }
         }
         Ok(())
@@ -224,5 +239,42 @@ mod tests {
             assert_eq!(rejected, Err(Rejection::UnknownDeposit));
         }
         assert_eq!(balances(&engine, 1), (6, 0));
+    }
+
+    #[test]
+    fn chargeback_needs_a_dispute_then_removes_held_funds_and_locks() {
+        let mut engine = Engine::default();
+        apply(&mut engine, 1, 1, Deposit(10)).unwrap();
+
+        let rejected = apply(&mut engine, 1, 1, Chargeback);
+        assert_eq!(rejected, Err(Rejection::NotDisputed));
+
+        apply(&mut engine, 1, 1, Dispute).unwrap();
+        apply(&mut engine, 1, 1, Chargeback).unwrap();
+        assert_eq!(balances(&engine, 1), (0, 0));
+        assert!(engine.accounts()[&1].locked);
+    }
+
+    #[test]
+    fn locked_account_rejects_every_transaction() {
+        let mut engine = Engine::default();
+        apply(&mut engine, 1, 1, Deposit(10)).unwrap();
+        apply(&mut engine, 1, 2, Deposit(7)).unwrap();
+        apply(&mut engine, 1, 1, Dispute).unwrap();
+        apply(&mut engine, 1, 2, Dispute).unwrap();
+        apply(&mut engine, 1, 1, Chargeback).unwrap();
+
+        let actions = [
+            (3, Deposit(5)),
+            (4, Withdrawal(1)),
+            (2, Resolve),
+            (2, Chargeback),
+            (1, Dispute),
+        ];
+        for (tx, action) in actions {
+            let rejected = apply(&mut engine, 1, tx, action);
+            assert_eq!(rejected, Err(Rejection::AccountLocked));
+        }
+        assert_eq!(balances(&engine, 1), (0, 7));
     }
 }
