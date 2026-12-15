@@ -29,7 +29,7 @@ Messages about skipped rows and rejected transactions go to stderr, so stdout ho
 - Unit tests in `src/main.rs` cover amount parsing and the number of fields.
 - `tests/cli.rs` runs the binary on each case in `tests/data/cases/` and compares stdout with the `expected.csv` written by hand. Other tests check stderr and the exit code.
 - I broke the rules on purpose in 12 ways. The unit tests and the cases each caught all 12.
-- Five larger cases (`generated_*`, 600 to 1,000 rows each) have expected outputs from an independent reference model that I wrote in Python. It is not part of this crate.
+- Five larger cases (`many_*`, 600 to 1,000 rows each) have expected outputs from an independent reference model that I wrote in Python. It is not part of this crate.
 - Amounts are integers in units of 0.0001, so arithmetic is exact. Amounts are `u64`, so a negative amount cannot reach the engine. Balances are `i128`, and they cannot overflow: at most 2^32 unique deposits of less than 2^64 units each sum to less than 2^96.
 
 ## AI disclosure
