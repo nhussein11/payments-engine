@@ -1,0 +1,801 @@
+type, client, tx, amount
+resolve,5,1
+dispute ,  9 ,  3
+dispute ,  5 ,  4
+resolve, 16, 3, 
+deposit,1,1,0.5964
+resolve ,  1 ,  1 ,  
+deposit ,  10 ,  2 ,  1.22
+resolve ,  10 ,  2
+resolve ,  10 ,  2
+withdrawal,24,3,20.7
+withdrawal, 15, 4, 100.84
+dispute, 14, 8
+dispute ,  1 ,  1
+resolve, 10, 2
+dispute ,  10 ,  2 ,  
+withdrawal ,  21 ,  5 ,  100.12
+dispute,20,2,
+dispute ,  21 ,  2 ,  
+deposit ,  6 ,  6 ,  0
+deposit ,  11 ,  7 ,  1
+deposit ,  2 ,  8 ,  0
+withdrawal ,  4 ,  9 ,  1
+withdrawal ,  1 ,  10 ,  1
+deposit,19,11,999.18
+withdrawal ,  0 ,  12 ,  5
+resolve, 2, 8, 
+deposit, 21, 13, 999
+deposit,4,14,100.9583
+withdrawal ,  10 ,  15 ,  1.55
+deposit,13,16,999.0
+dispute,6,6,
+deposit,22,17,0.4
+dispute ,  22 ,  17
+dispute,21,13
+deposit ,  12 ,  18 ,  20
+withdrawal ,  2 ,  19 ,  1
+deposit, 24, 20, 1.1
+deposit ,  21 ,  21 ,  20.74
+dispute,21,21
+withdrawal ,  16 ,  22 ,  0
+resolve ,  10 ,  2 ,  
+deposit ,  3 ,  23 ,  100.60
+dispute,3,23,
+deposit, 24, 24, 999.0257
+deposit ,  20 ,  25 ,  20.7
+resolve, 9, 17
+deposit ,  24 ,  26 ,  20
+dispute, 2, 8, 
+deposit ,  3 ,  27 ,  0.13
+dispute,1,1,
+deposit,22,28,20.47
+resolve ,  13 ,  16
+dispute,20,25,
+deposit, 15, 29, 100.4250
+dispute, 5, 7
+deposit ,  13 ,  30 ,  0
+deposit,9,31,20.37
+withdrawal ,  16 ,  32 ,  5.1
+dispute, 12, 18
+deposit ,  5 ,  33 ,  20.3841
+resolve ,  22 ,  28 ,  
+dispute, 19, 11, 
+deposit, 8, 34, 999.6752
+withdrawal,17,35,5.1
+withdrawal,6,36,20
+deposit, 16, 37, 999.7
+resolve,21,13
+resolve,3,27,
+dispute ,  20 ,  25 ,  
+dispute,24,26,
+deposit ,  24 ,  38 ,  0
+resolve, 18, 31, 
+dispute, 24, 26
+dispute,16,37
+deposit ,  20 ,  39 ,  999
+deposit ,  12 ,  40 ,  20.4
+deposit, 17, 41, 20.00
+deposit ,  12 ,  42 ,  100.7
+resolve, 2, 8
+resolve, 12, 18
+dispute ,  24 ,  26 ,  
+dispute ,  12 ,  40
+dispute, 24, 24
+deposit ,  3 ,  43 ,  0.62
+deposit ,  11 ,  44 ,  0.5483
+withdrawal, 15, 45, 20.4783
+resolve ,  3 ,  23 ,  
+deposit ,  7 ,  46 ,  20.31
+deposit ,  4 ,  47 ,  1.38
+resolve,9,31
+dispute, 13, 30
+resolve,22,28
+deposit ,  9 ,  48 ,  20.7
+deposit,11,49,20
+resolve ,  16 ,  37 ,  
+withdrawal ,  11 ,  50 ,  0
+dispute ,  16 ,  37 ,  
+resolve ,  4 ,  44
+deposit,4,51,20.59
+deposit ,  6 ,  52 ,  1
+withdrawal, 11, 53, 999.1
+deposit ,  2 ,  54 ,  20.72
+deposit,16,55,100.19
+dispute, 24, 38, 
+dispute,13,30
+deposit, 16, 56, 100.8121
+resolve,16,37,
+deposit, 18, 57, 1.1
+deposit,9,58,20.01
+deposit ,  11 ,  59 ,  1
+deposit, 21, 60, 0.5505
+deposit ,  15 ,  61 ,  1.1058
+deposit, 0, 62, 1
+deposit, 17, 63, 0.85
+dispute ,  17 ,  44 ,  
+deposit,6,64,0.3526
+withdrawal,20,65,20.8
+withdrawal, 4, 66, 999.3
+withdrawal, 9, 67, 5.7
+withdrawal,12,68,5
+dispute ,  4 ,  47
+deposit,22,69,1
+deposit,17,70,1.3
+withdrawal ,  1 ,  71 ,  999
+dispute, 24, 48
+deposit,4,72,100
+dispute,21,60,
+resolve ,  21 ,  60
+deposit, 10, 73, 999
+withdrawal ,  13 ,  74 ,  999.0552
+deposit,3,75,999
+deposit,10,76,5.8814
+dispute,23,26,
+deposit,14,77,20.5666
+withdrawal, 8, 78, 100.3126
+withdrawal, 24, 79, 20.93
+deposit,5,80,5.9913
+deposit,19,81,999.9
+dispute,9,69,
+deposit,0,82,1
+deposit,8,83,999.5617
+deposit, 15, 84, 999.02
+dispute, 12, 18, 
+deposit, 18, 85, 20
+withdrawal, 7, 86, 1.92
+resolve ,  15 ,  61 ,  
+dispute, 20, 25
+deposit, 7, 87, 1.6410
+deposit ,  14 ,  88 ,  20.6471
+resolve,16,41
+deposit, 17, 89, 999
+withdrawal,13,90,20.37
+deposit ,  16 ,  91 ,  5.8518
+dispute, 17, 41, 
+deposit ,  20 ,  92 ,  1.33
+deposit ,  1 ,  93 ,  100.23
+resolve,24,20,
+dispute,9,48
+withdrawal, 10, 94, 999.15
+deposit,11,95,5.4514
+resolve, 10, 29, 
+dispute ,  11 ,  95
+deposit,17,96,100.9987
+withdrawal ,  7 ,  97 ,  1
+deposit ,  24 ,  98 ,  999.5
+deposit,1,99,1.9
+withdrawal, 11, 100, 0
+deposit,17,101,1
+dispute,11,49,
+withdrawal ,  16 ,  102 ,  20.6
+deposit, 4, 103, 20
+resolve ,  5 ,  80
+resolve ,  14 ,  88 ,  
+withdrawal, 0, 104, 5.3
+dispute,5,80,
+withdrawal,24,105,1
+resolve, 10, 76
+resolve, 4, 47, 
+dispute, 8, 83, 
+resolve,0,62
+resolve,23,85,
+dispute ,  24 ,  20
+withdrawal, 19, 106, 999.59
+deposit ,  7 ,  107 ,  999.2849
+withdrawal,22,108,999.2828
+deposit ,  10 ,  109 ,  100.66
+dispute,10,2,
+withdrawal,3,110,0.59
+dispute ,  18 ,  57
+withdrawal,19,111,1
+dispute, 14, 88
+deposit,12,112,20.0081
+dispute,18,57,
+resolve, 7, 87, 
+withdrawal ,  18 ,  113 ,  5.39
+resolve,5,70
+deposit ,  18 ,  114 ,  20.3901
+resolve,24,30,
+withdrawal,5,115,999.3
+resolve ,  3 ,  27
+deposit,19,116,0.7
+dispute ,  3 ,  6 ,  
+dispute,22,17,
+resolve,13,16
+dispute, 6, 52, 
+resolve ,  24 ,  26 ,  
+resolve ,  0 ,  82 ,  
+deposit, 19, 117, 5
+resolve, 3, 41, 
+withdrawal ,  2 ,  118 ,  100.22
+deposit,13,119,999.32
+dispute, 11, 59
+resolve ,  14 ,  88
+withdrawal,9,120,5.1
+resolve, 24, 20, 
+resolve, 4, 100
+dispute ,  2 ,  30
+deposit,10,121,0.3059
+deposit,20,122,999.06
+withdrawal ,  15 ,  123 ,  999.91
+resolve,16,11
+deposit, 24, 124, 999.36
+dispute ,  22 ,  23
+dispute, 19, 117, 
+resolve ,  3 ,  43
+withdrawal,10,125,1.07
+deposit, 0, 126, 100.19
+withdrawal,7,127,5.6
+deposit,5,128,1.2810
+deposit,3,129,999.4922
+withdrawal ,  3 ,  130 ,  20
+resolve,16,37,
+deposit, 4, 131, 1.43
+resolve,20,92,
+dispute, 22, 69
+deposit ,  13 ,  132 ,  5.9446
+withdrawal, 18, 133, 999
+dispute ,  8 ,  118
+resolve ,  10 ,  121
+withdrawal ,  3 ,  134 ,  999.3
+withdrawal,16,135,1.8316
+resolve, 5, 79, 
+withdrawal, 23, 136, 5.3
+resolve, 12, 99
+deposit,5,137,999.6
+resolve ,  12 ,  42 ,  
+deposit ,  8 ,  138 ,  1.0418
+withdrawal,22,139,0.0915
+deposit, 10, 140, 5.0759
+withdrawal ,  14 ,  141 ,  0.34
+deposit,23,142,20.43
+deposit ,  10 ,  143 ,  0.6
+deposit ,  22 ,  144 ,  999.7
+withdrawal,9,145,0
+withdrawal,2,146,100.9
+deposit ,  11 ,  147 ,  1.9273
+withdrawal ,  21 ,  148 ,  100.96
+deposit,0,149,0
+dispute,0,93,
+deposit,20,150,100.03
+resolve ,  5 ,  128 ,  
+deposit,6,151,1
+dispute, 21, 44, 
+resolve,19,1,
+deposit ,  7 ,  152 ,  5
+resolve, 17, 101, 
+deposit,15,153,999.3
+deposit, 9, 154, 0.1
+resolve, 17, 63
+resolve, 16, 55
+withdrawal, 4, 155, 100.92
+deposit, 19, 156, 20.9752
+resolve, 3, 48, 
+dispute,12,18,
+deposit,6,157,20.6
+withdrawal, 6, 158, 0.55
+deposit ,  4 ,  159 ,  1.96
+withdrawal,10,160,0
+deposit, 9, 161, 0.7
+deposit,2,162,0
+withdrawal,13,163,100.9725
+dispute ,  3 ,  147
+resolve ,  10 ,  140
+resolve, 6, 157
+deposit, 19, 164, 0
+resolve, 24, 124, 
+deposit ,  18 ,  165 ,  0.37
+dispute ,  7 ,  72
+deposit ,  6 ,  166 ,  0.69
+resolve,19,117,
+deposit ,  7 ,  167 ,  1.8036
+deposit,12,168,999
+withdrawal ,  13 ,  169 ,  20.3916
+dispute, 24, 15
+resolve,4,51
+withdrawal,7,170,999.2
+resolve, 11, 95, 
+withdrawal,23,171,0
+deposit,6,172,0.4
+deposit, 11, 173, 999.1376
+resolve ,  19 ,  27 ,  
+dispute ,  4 ,  159
+dispute,19,81
+deposit,13,174,100.8
+resolve, 1, 93, 
+deposit ,  19 ,  175 ,  1
+withdrawal, 0, 176, 5.08
+dispute,12,112
+deposit, 7, 177, 1.95
+dispute,1,55,
+withdrawal, 0, 178, 999.7960
+dispute ,  24 ,  124 ,  
+withdrawal, 7, 179, 0.42
+withdrawal ,  23 ,  180 ,  999.4542
+dispute,1,1,
+dispute, 18, 105, 
+withdrawal, 18, 181, 5
+deposit,0,182,1.99
+deposit, 2, 183, 100.57
+resolve ,  11 ,  59 ,  
+resolve ,  7 ,  87
+dispute ,  20 ,  92
+withdrawal,12,184,0
+resolve,18,57
+dispute ,  4 ,  72
+deposit,15,185,0.8966
+resolve, 11, 173
+deposit ,  5 ,  186 ,  999
+deposit,1,187,999.69
+withdrawal,7,188,999.70
+dispute ,  4 ,  47 ,  
+deposit, 6, 189, 1.53
+dispute, 11, 59
+deposit ,  3 ,  190 ,  1
+withdrawal ,  4 ,  191 ,  5.3293
+resolve,21,106,
+resolve,4,159,
+deposit,19,192,1.6995
+deposit,15,193,999.4
+dispute ,  1 ,  93 ,  
+deposit,20,194,20
+deposit ,  5 ,  195 ,  1.56
+resolve,15,29,
+withdrawal,16,196,1.3
+deposit ,  16 ,  197 ,  20.7858
+dispute ,  17 ,  101 ,  
+deposit, 13, 198, 100.6
+resolve ,  2 ,  162 ,  
+deposit,20,199,20.0
+dispute,14,77,
+dispute, 19, 117
+dispute ,  17 ,  192 ,  
+deposit, 17, 200, 999.5
+withdrawal ,  19 ,  201 ,  100.4916
+deposit ,  18 ,  202 ,  999.0148
+resolve,9,58,
+deposit ,  6 ,  203 ,  5
+deposit ,  3 ,  204 ,  5
+resolve ,  20 ,  150
+deposit,15,205,999
+deposit ,  17 ,  206 ,  0.5
+deposit, 22, 207, 20.58
+resolve, 13, 198
+deposit ,  16 ,  208 ,  100.24
+dispute,7,87
+deposit ,  21 ,  209 ,  5.0061
+withdrawal,20,210,20.23
+deposit, 18, 211, 0.2436
+dispute, 20, 194
+resolve ,  15 ,  185 ,  
+dispute,5,190,
+dispute ,  0 ,  182 ,  
+dispute,4,136,
+dispute, 2, 20, 
+resolve, 4, 47, 
+withdrawal,4,212,1.91
+dispute, 3, 75, 
+withdrawal ,  7 ,  213 ,  5.0
+withdrawal,1,214,100.4
+deposit, 7, 215, 999.3932
+deposit ,  16 ,  216 ,  20.4966
+withdrawal,1,217,1.9
+deposit, 0, 218, 20
+dispute, 5, 128, 
+deposit,2,219,100.8
+deposit, 15, 220, 20.5174
+withdrawal,24,221,5.21
+dispute ,  13 ,  27
+deposit ,  9 ,  222 ,  0.3
+withdrawal,20,223,5
+deposit, 3, 224, 0.2
+deposit,9,225,100
+withdrawal, 2, 226, 5.8114
+dispute, 7, 150, 
+deposit ,  24 ,  227 ,  5.3040
+withdrawal ,  9 ,  228 ,  5
+deposit ,  16 ,  229 ,  20
+dispute,7,107
+deposit ,  18 ,  230 ,  5.8
+deposit,8,231,1.0386
+deposit,12,232,999.20
+withdrawal,8,233,5
+deposit, 9, 234, 0.1152
+deposit,21,235,0.67
+resolve, 6, 172, 
+deposit, 0, 236, 1.7379
+resolve ,  18 ,  211
+resolve,3,204,
+dispute ,  2 ,  54
+withdrawal,9,237,20.1
+withdrawal,7,238,5
+resolve ,  20 ,  92
+dispute ,  13 ,  132 ,  
+withdrawal, 0, 239, 100.8
+withdrawal ,  24 ,  240 ,  999
+dispute ,  19 ,  175 ,  
+dispute,8,231,
+dispute, 3, 23
+withdrawal, 22, 241, 100.68
+dispute, 11, 49, 
+dispute, 1, 93, 
+deposit,17,242,100.44
+deposit,19,243,100
+resolve ,  24 ,  20
+withdrawal, 6, 244, 5.3296
+resolve, 15, 185, 
+deposit ,  17 ,  245 ,  100.7
+withdrawal ,  6 ,  246 ,  999.9212
+dispute, 17, 245
+resolve, 0, 149
+resolve, 7, 152, 
+deposit ,  7 ,  247 ,  100.43
+resolve ,  9 ,  126
+resolve,6,166
+dispute,2,219
+dispute, 5, 186, 
+dispute, 6, 166
+dispute,11,44,
+dispute,17,245
+dispute, 21, 209
+deposit,23,248,1.0235
+resolve, 24, 227, 
+withdrawal,5,249,999.33
+withdrawal, 1, 250, 20.6
+resolve ,  7 ,  46
+deposit ,  10 ,  251 ,  100.13
+dispute, 1, 59
+withdrawal,14,252,0.18
+deposit,18,253,5.4
+deposit, 9, 254, 20.3
+dispute ,  17 ,  206
+resolve, 9, 126, 
+resolve,5,137
+deposit, 20, 255, 100.6
+deposit, 20, 256, 5.1940
+withdrawal ,  23 ,  257 ,  5.8929
+deposit, 23, 258, 5
+resolve, 21, 235, 
+deposit, 5, 259, 100.01
+dispute,19,81
+resolve ,  24 ,  24 ,  
+deposit,12,260,20.3
+dispute, 1, 99, 
+dispute ,  20 ,  39 ,  
+resolve, 3, 251, 
+resolve,10,2,
+deposit,9,261,1.04
+withdrawal,16,262,100.7
+dispute ,  13 ,  16 ,  
+dispute ,  10 ,  35 ,  
+dispute,17,41
+dispute,5,181,
+dispute,1,99
+deposit, 8, 263, 1.3359
+dispute ,  16 ,  165 ,  
+withdrawal, 24, 264, 5.0141
+deposit,8,265,999.04
+deposit ,  18 ,  266 ,  20.0819
+resolve,12,232,
+deposit,11,267,100.19
+deposit ,  4 ,  268 ,  0
+withdrawal ,  4 ,  269 ,  1.2492
+resolve ,  13 ,  207 ,  
+resolve,18,57,
+dispute ,  18 ,  253
+dispute, 7, 178, 
+dispute, 3, 204, 
+dispute, 9, 142, 
+withdrawal,22,270,100.2
+deposit ,  6 ,  271 ,  1.8
+withdrawal,21,272,100.88
+deposit,18,273,0.28
+dispute ,  10 ,  210 ,  
+dispute,6,166,
+resolve, 8, 110
+withdrawal ,  14 ,  274 ,  999.3613
+dispute,4,103
+resolve ,  11 ,  267
+deposit,8,275,1
+withdrawal ,  1 ,  276 ,  20.29
+withdrawal ,  18 ,  277 ,  20
+deposit,10,278,0.3
+deposit, 7, 279, 5.1
+resolve, 16, 55, 
+resolve, 18, 230
+withdrawal,18,280,0.4
+resolve ,  3 ,  190 ,  
+withdrawal, 7, 281, 999.2
+dispute, 1, 93, 
+withdrawal,13,282,999
+resolve,5,201,
+deposit ,  4 ,  283 ,  20
+withdrawal,17,284,1.4
+dispute ,  18 ,  202
+deposit ,  14 ,  285 ,  100.60
+withdrawal,6,286,1.1739
+deposit,9,287,20.1492
+resolve ,  19 ,  116 ,  
+deposit, 6, 288, 1.31
+resolve ,  7 ,  279
+dispute ,  19 ,  81 ,  
+withdrawal, 15, 289, 5.5
+withdrawal, 14, 290, 100.94
+resolve,20,256
+deposit ,  14 ,  291 ,  5.5
+withdrawal, 3, 292, 100
+withdrawal ,  10 ,  293 ,  20.54
+deposit ,  3 ,  294 ,  1.5
+deposit,23,295,5.8707
+dispute,19,81
+resolve ,  12 ,  42 ,  
+resolve, 23, 248, 
+dispute ,  19 ,  11
+withdrawal ,  14 ,  296 ,  999.17
+resolve, 8, 96
+dispute,22,69
+withdrawal, 13, 297, 20
+dispute, 13, 16, 
+resolve, 17, 257
+withdrawal ,  17 ,  298 ,  5.01
+deposit,13,299,20.69
+withdrawal,7,300,0
+deposit ,  15 ,  301 ,  20.8109
+deposit, 11, 302, 5.9
+dispute ,  9 ,  254 ,  
+withdrawal,17,303,5.1
+deposit, 23, 304, 1
+deposit, 21, 305, 0
+deposit, 20, 306, 5.07
+deposit, 8, 307, 20.5
+withdrawal ,  3 ,  308 ,  1
+resolve ,  9 ,  222 ,  
+deposit ,  12 ,  309 ,  5.06
+deposit, 21, 310, 20
+withdrawal ,  23 ,  311 ,  1.8062
+resolve, 13, 8, 
+dispute ,  15 ,  12
+deposit, 7, 312, 20.1
+dispute,19,243
+deposit ,  2 ,  313 ,  0.86
+resolve ,  6 ,  288
+dispute, 7, 232
+dispute ,  15 ,  193
+deposit,23,314,20.1
+deposit, 3, 315, 5.4
+deposit,1,316,0.2537
+dispute,13,299,
+dispute ,  7 ,  279 ,  
+deposit, 22, 317, 5.60
+deposit, 12, 318, 999.1
+deposit, 10, 319, 20.8185
+deposit ,  11 ,  320 ,  5.1446
+dispute,22,207
+withdrawal,20,321,20.1508
+resolve ,  23 ,  91 ,  
+withdrawal,7,322,1.52
+dispute,4,131
+deposit ,  10 ,  323 ,  999
+dispute ,  8 ,  275
+withdrawal,8,324,100.6767
+resolve, 7, 215
+withdrawal ,  14 ,  325 ,  0.20
+deposit ,  16 ,  326 ,  0
+resolve,2,69,
+deposit, 15, 327, 0.8
+withdrawal,17,328,100.6747
+withdrawal ,  12 ,  329 ,  100.3492
+dispute, 21, 36, 
+withdrawal ,  2 ,  330 ,  0.8
+withdrawal, 2, 331, 5.9098
+dispute, 23, 153, 
+deposit,13,332,1.04
+withdrawal,8,333,0.8
+deposit, 13, 334, 0
+withdrawal, 3, 335, 5.19
+withdrawal,11,336,100.30
+deposit,9,337,0.35
+withdrawal,22,338,20
+deposit, 13, 339, 20.72
+deposit, 3, 340, 5.8736
+deposit, 12, 341, 999.7184
+deposit, 23, 342, 0.2828
+withdrawal,0,343,1.8522
+dispute, 3, 340, 
+dispute, 19, 163, 
+withdrawal, 15, 344, 20.59
+dispute ,  1 ,  187
+resolve,11,267
+resolve,7,247
+deposit,12,345,999.1
+deposit ,  9 ,  346 ,  0.1439
+deposit, 24, 347, 100.16
+dispute,3,294,
+dispute, 15, 317
+resolve ,  16 ,  208 ,  
+deposit,4,348,20.60
+dispute ,  18 ,  57
+resolve, 9, 254
+resolve ,  24 ,  98 ,  
+resolve,12,40
+deposit, 6, 349, 0.2
+deposit ,  9 ,  350 ,  0.9978
+withdrawal, 17, 351, 100.21
+deposit ,  15 ,  352 ,  20.6775
+dispute,18,165
+dispute ,  0 ,  82
+deposit ,  1 ,  353 ,  1.86
+deposit ,  21 ,  354 ,  0.73
+withdrawal, 14, 355, 5
+deposit,4,356,20.6293
+resolve,16,56
+dispute,9,287,
+dispute,6,52
+dispute, 18, 360, 
+dispute,6,349,
+withdrawal ,  18 ,  357 ,  5
+deposit, 4, 358, 1.1237
+deposit,11,359,1
+withdrawal ,  6 ,  360 ,  1.7795
+withdrawal ,  12 ,  361 ,  20.89
+resolve,19,116
+withdrawal,23,362,999
+deposit,20,363,999.0
+resolve ,  5 ,  137 ,  
+deposit ,  0 ,  364 ,  1.82
+withdrawal,11,365,1.87
+resolve ,  22 ,  275 ,  
+deposit ,  7 ,  366 ,  100.43
+withdrawal ,  1 ,  367 ,  0.9985
+withdrawal ,  2 ,  368 ,  100.7828
+deposit, 13, 369, 100.2
+deposit,23,370,999.28
+resolve ,  20 ,  122 ,  
+resolve, 10, 76, 
+deposit, 1, 371, 100
+dispute ,  15 ,  365 ,  
+deposit ,  15 ,  372 ,  0.9
+deposit, 17, 373, 20
+resolve ,  17 ,  245 ,  
+deposit, 1, 374, 999.7705
+dispute ,  4 ,  159 ,  
+deposit, 22, 375, 100
+dispute,3,190,
+resolve,0,236
+deposit,12,376,100.1189
+withdrawal,6,377,999.73
+deposit,7,378,999
+deposit ,  18 ,  379 ,  5
+resolve, 18, 253, 
+withdrawal,13,380,999.18
+dispute ,  7 ,  177 ,  
+deposit ,  22 ,  381 ,  20.53
+dispute ,  7 ,  261
+deposit,12,382,0.6902
+deposit ,  7 ,  383 ,  100.78
+dispute,13,369
+deposit, 15, 384, 1.16
+resolve ,  12 ,  168 ,  
+deposit, 14, 385, 0.9690
+deposit,14,386,999.8803
+withdrawal,8,387,999.15
+deposit, 11, 388, 1
+deposit ,  16 ,  389 ,  20
+dispute,2,313
+dispute,11,267,
+dispute, 0, 57, 
+resolve ,  9 ,  278 ,  
+deposit ,  0 ,  390 ,  999.6
+dispute,11,320
+deposit ,  2 ,  391 ,  999.1
+dispute,19,117
+dispute ,  22 ,  317
+withdrawal, 24, 392, 5
+deposit,19,393,0.3130
+resolve ,  0 ,  390
+resolve, 3, 72, 
+deposit ,  24 ,  394 ,  5.4
+withdrawal,9,395,20.1
+resolve,8,144
+deposit,11,396,0.02
+resolve, 7, 366
+withdrawal ,  20 ,  397 ,  999.4
+withdrawal ,  10 ,  398 ,  0.9496
+withdrawal,17,399,20.5195
+dispute,12,61
+deposit, 1, 400, 0.59
+deposit,15,401,0.12
+withdrawal ,  12 ,  402 ,  20
+deposit,11,403,0.3
+withdrawal,5,404,0.53
+deposit,12,405,999.24
+deposit ,  11 ,  406 ,  999.09
+dispute ,  3 ,  43 ,  
+deposit ,  10 ,  407 ,  1
+withdrawal ,  16 ,  408 ,  999.66
+deposit, 20, 409, 100.7
+resolve, 22, 381
+resolve,7,366
+withdrawal,6,410,999.55
+resolve ,  24 ,  347 ,  
+resolve, 5, 80, 
+withdrawal ,  0 ,  411 ,  1
+deposit, 9, 412, 1.5
+withdrawal, 9, 413, 5.46
+dispute, 7, 247, 
+deposit, 15, 414, 1
+withdrawal,9,415,20.1052
+deposit, 3, 416, 100.14
+withdrawal, 23, 417, 100.56
+withdrawal,6,418,1.0
+dispute ,  13 ,  339 ,  
+resolve ,  5 ,  80 ,  
+dispute, 22, 370
+withdrawal, 11, 419, 5.0063
+dispute ,  12 ,  307
+deposit ,  7 ,  420 ,  100.6
+dispute, 15, 384
+withdrawal ,  14 ,  421 ,  20.4917
+deposit,20,422,1.2
+deposit ,  10 ,  423 ,  5.7
+deposit, 3, 424, 5.4574
+deposit, 12, 425, 999.05
+dispute ,  15 ,  193
+resolve, 21, 334
+resolve,3,75,
+resolve,12,405
+withdrawal,24,426,0.1140
+resolve, 11, 396
+dispute, 3, 190, 
+dispute,15,84,
+dispute, 19, 298, 
+resolve ,  10 ,  109 ,  
+dispute, 8, 369, 
+withdrawal ,  14 ,  427 ,  1.3895
+deposit ,  8 ,  428 ,  5
+withdrawal ,  3 ,  429 ,  999.6
+deposit,16,430,0.90
+deposit,24,431,0
+resolve ,  7 ,  167 ,  
+dispute ,  10 ,  278 ,  
+dispute, 0, 82, 
+deposit ,  8 ,  432 ,  1.81
+deposit, 3, 433, 100.86
+deposit, 9, 434, 999
+resolve ,  6 ,  380
+deposit, 19, 435, 20
+deposit,10,436,0.78
+deposit, 11, 437, 1.3392
+dispute,0,364
+dispute ,  7 ,  247 ,  
+deposit, 2, 438, 0.44
+deposit,9,439,0.7693
+withdrawal, 8, 440, 5.45
+dispute ,  23 ,  370 ,  
+withdrawal,1,441,1.0821
+withdrawal, 4, 442, 5.8
+deposit ,  23 ,  443 ,  5
+resolve ,  7 ,  177
+deposit, 17, 444, 0.4
+resolve ,  15 ,  153 ,  
+withdrawal, 15, 445, 1
+dispute,13,339,
+withdrawal, 20, 446, 999.76
+deposit, 6, 447, 1
+resolve,23,314
+deposit,24,448,20.9
+withdrawal ,  7 ,  449 ,  999
+deposit, 22, 450, 5.6595
+deposit,9,451,20.50
+deposit ,  13 ,  452 ,  5.2
+withdrawal, 6, 453, 5.6535
+resolve, 15, 436, 
+deposit, 16, 454, 999.38
+dispute,1,316,
+dispute ,  18 ,  57
+resolve, 20, 39
+dispute, 12, 40
+deposit ,  3 ,  455 ,  1.5499
+withdrawal, 23, 456, 0.43
+dispute, 15, 301, 

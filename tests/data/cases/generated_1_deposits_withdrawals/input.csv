@@ -1,0 +1,601 @@
+type, client, tx, amount
+deposit ,  4 ,  1 ,  5.1931
+withdrawal,30,2,999.6
+deposit ,  1 ,  3 ,  20
+withdrawal, 17, 4, 999
+withdrawal, 1, 5, 0
+withdrawal,24,6,999.3548
+withdrawal ,  33 ,  7 ,  1.7174
+withdrawal ,  22 ,  8 ,  1.3584
+withdrawal,1,9,20
+deposit ,  18 ,  10 ,  0.5450
+deposit,12,11,5.4655
+withdrawal, 32, 12, 20
+deposit, 25, 13, 20.28
+withdrawal ,  23 ,  14 ,  0
+withdrawal,33,15,20.6070
+withdrawal, 30, 16, 0.5054
+withdrawal, 10, 17, 100
+withdrawal,34,18,100.3803
+deposit, 36, 19, 5.75
+withdrawal,38,20,999.0093
+withdrawal,32,21,1.8
+deposit,3,22,20.5
+withdrawal, 26, 23, 20.5845
+deposit ,  34 ,  24 ,  100.5425
+withdrawal, 14, 25, 999.2
+withdrawal,35,26,5
+deposit, 1, 27, 20.02
+deposit, 7, 28, 100.30
+deposit,10,29,1.4
+withdrawal ,  18 ,  30 ,  20.5275
+deposit, 1, 31, 5.63
+deposit, 12, 32, 5.17
+withdrawal,32,33,1.9922
+withdrawal,1,34,1.0292
+deposit, 10, 35, 20.8295
+deposit, 14, 36, 999.8463
+deposit, 1, 37, 20.94
+withdrawal,27,38,0.4
+withdrawal,3,39,5
+deposit ,  19 ,  40 ,  999.2592
+withdrawal ,  8 ,  41 ,  0
+withdrawal ,  13 ,  42 ,  100.7
+withdrawal, 39, 43, 100.0613
+deposit ,  6 ,  44 ,  1.9394
+withdrawal, 31, 45, 0.63
+deposit, 1, 46, 5.65
+deposit, 12, 47, 5.9
+deposit,13,48,5.1579
+withdrawal, 22, 49, 999.8754
+withdrawal,34,50,1
+deposit, 10, 51, 1.8
+deposit ,  21 ,  52 ,  100.82
+deposit ,  21 ,  53 ,  0.4
+withdrawal, 38, 54, 999.8
+withdrawal,6,55,5.0641
+deposit, 9, 56, 1
+withdrawal,24,57,0.9
+withdrawal ,  17 ,  58 ,  5
+deposit,17,59,0.07
+deposit, 0, 60, 0
+withdrawal,2,61,1.3926
+deposit, 28, 62, 1.3
+withdrawal ,  6 ,  63 ,  20.61
+withdrawal, 30, 64, 5.1
+withdrawal,2,65,0.01
+withdrawal, 20, 66, 20.64
+deposit ,  4 ,  67 ,  5.9854
+deposit,13,68,100.8895
+withdrawal,16,69,1.8
+deposit, 15, 70, 5.13
+deposit,28,71,0.94
+withdrawal, 24, 72, 5.06
+deposit,37,73,5.40
+deposit,39,74,100
+deposit, 1, 75, 1
+deposit ,  4 ,  76 ,  999
+withdrawal ,  18 ,  77 ,  5.8081
+withdrawal, 9, 78, 0.82
+deposit ,  11 ,  79 ,  1.2
+withdrawal ,  20 ,  80 ,  5.17
+deposit, 13, 81, 1
+withdrawal,39,82,999.9
+deposit, 27, 83, 100
+withdrawal ,  15 ,  84 ,  5.1055
+withdrawal, 35, 85, 5.8869
+withdrawal,29,86,0.64
+deposit ,  31 ,  87 ,  0
+deposit ,  22 ,  88 ,  100.2
+deposit ,  17 ,  89 ,  20.9241
+deposit,5,90,1
+deposit,20,91,100.7
+deposit,31,92,999.7
+withdrawal,21,93,100.4
+deposit ,  4 ,  94 ,  100.6
+deposit, 13, 95, 5.48
+withdrawal ,  23 ,  96 ,  1
+withdrawal ,  38 ,  97 ,  100.9359
+deposit, 16, 98, 20
+deposit,25,99,999.5701
+deposit ,  10 ,  100 ,  100
+withdrawal ,  6 ,  101 ,  5.1
+withdrawal ,  39 ,  102 ,  999.1343
+withdrawal ,  15 ,  103 ,  20.7092
+deposit, 20, 104, 20.2069
+withdrawal ,  7 ,  105 ,  20.9841
+withdrawal,18,106,5.4066
+withdrawal ,  0 ,  107 ,  1.8656
+withdrawal,1,108,999.9
+withdrawal,13,109,1.4
+deposit ,  17 ,  110 ,  5.95
+withdrawal ,  28 ,  111 ,  1.89
+deposit, 7, 112, 1.9347
+deposit,6,113,0
+deposit,8,114,0.81
+withdrawal,19,115,20.82
+withdrawal, 20, 116, 0.2029
+withdrawal, 22, 117, 5.8835
+deposit, 36, 118, 20.1852
+deposit,35,119,0.4
+withdrawal,29,120,100.8469
+withdrawal ,  19 ,  121 ,  999.2790
+withdrawal ,  33 ,  122 ,  1
+withdrawal ,  37 ,  123 ,  20.66
+withdrawal, 37, 124, 999.1109
+withdrawal, 15, 125, 999
+deposit,9,126,999.65
+withdrawal,4,127,100.01
+withdrawal, 26, 128, 999.89
+deposit ,  16 ,  129 ,  20.2779
+deposit, 17, 130, 100.1615
+deposit,4,131,999
+deposit, 10, 132, 999.1524
+withdrawal,17,133,100.4
+deposit, 15, 134, 5
+deposit, 33, 135, 999.6032
+deposit,3,136,1.48
+deposit, 14, 137, 20.9192
+deposit,16,138,100.5
+deposit ,  39 ,  139 ,  999
+withdrawal, 39, 140, 20.5186
+withdrawal,15,141,5
+withdrawal,10,142,100.7
+withdrawal, 16, 143, 20.8
+deposit ,  8 ,  144 ,  999.72
+deposit,25,145,1.1
+withdrawal,19,146,0.1
+deposit,31,147,0
+deposit ,  38 ,  148 ,  0
+deposit, 33, 149, 999.72
+withdrawal ,  17 ,  150 ,  0
+deposit, 14, 151, 20.7369
+withdrawal ,  14 ,  152 ,  1.4647
+withdrawal ,  24 ,  153 ,  1.74
+deposit,37,154,0
+deposit, 0, 155, 20.5235
+withdrawal,18,156,1.6
+withdrawal, 9, 157, 0.0248
+deposit, 34, 158, 0.9252
+deposit ,  5 ,  159 ,  20
+deposit,3,160,100
+withdrawal ,  7 ,  161 ,  20.1
+deposit ,  8 ,  162 ,  999.4
+withdrawal ,  24 ,  163 ,  5.43
+withdrawal, 15, 164, 1.0
+deposit, 38, 165, 999
+withdrawal,35,166,20.8
+withdrawal,34,167,20.11
+withdrawal, 4, 168, 5
+deposit, 13, 169, 20
+withdrawal ,  32 ,  170 ,  20.82
+deposit, 20, 171, 0
+deposit, 8, 172, 20
+withdrawal, 17, 173, 0.40
+deposit ,  2 ,  174 ,  20.09
+deposit,8,175,5
+withdrawal ,  19 ,  176 ,  0.6
+deposit,13,177,5.5548
+withdrawal ,  37 ,  178 ,  20.1
+withdrawal,28,179,100
+withdrawal,18,180,999.2
+deposit,33,181,5.1595
+deposit ,  36 ,  182 ,  0.07
+withdrawal,34,183,5.68
+deposit,17,184,5
+deposit, 9, 185, 5.53
+withdrawal,28,186,5.7859
+withdrawal, 24, 187, 0
+deposit,33,188,20.94
+withdrawal, 36, 189, 999.55
+withdrawal ,  23 ,  190 ,  20.5036
+withdrawal,21,191,100.8
+deposit ,  16 ,  192 ,  999.3
+withdrawal ,  11 ,  193 ,  20
+withdrawal ,  17 ,  194 ,  999.1
+deposit, 36, 195, 100
+withdrawal ,  13 ,  196 ,  999.2840
+deposit ,  23 ,  197 ,  20.4
+withdrawal ,  38 ,  198 ,  20.3853
+deposit ,  23 ,  199 ,  100.3093
+withdrawal,16,200,20
+withdrawal,24,201,100
+deposit, 32, 202, 100.9578
+deposit ,  29 ,  203 ,  0.31
+withdrawal ,  0 ,  204 ,  100.19
+deposit, 20, 205, 100.93
+deposit, 34, 206, 100.66
+deposit ,  8 ,  207 ,  100.7
+withdrawal, 10, 208, 5.0157
+withdrawal ,  36 ,  209 ,  0.6035
+deposit, 1, 210, 0
+deposit,29,211,5.6105
+withdrawal, 24, 212, 20.1908
+deposit,26,213,1.0
+withdrawal, 23, 214, 1.96
+withdrawal, 26, 215, 5.84
+withdrawal,17,216,20.5503
+deposit,31,217,20
+deposit,13,218,1
+deposit ,  9 ,  219 ,  20.1621
+withdrawal, 11, 220, 0.1460
+withdrawal ,  3 ,  221 ,  100.3576
+deposit, 6, 222, 999.9057
+withdrawal, 7, 223, 5.4
+deposit ,  3 ,  224 ,  1.1428
+deposit,28,225,5.8320
+withdrawal, 7, 226, 100
+deposit ,  39 ,  227 ,  999.3
+deposit ,  26 ,  228 ,  999.87
+withdrawal,34,229,1.5522
+deposit,22,230,999
+deposit, 28, 231, 5.1
+deposit ,  17 ,  232 ,  999.4036
+deposit,16,233,1
+deposit,38,234,100.2438
+deposit, 30, 235, 999.50
+deposit, 31, 236, 5.9814
+deposit ,  11 ,  237 ,  100.2968
+deposit, 3, 238, 100.5
+withdrawal ,  13 ,  239 ,  5.8089
+deposit,8,240,1.4
+deposit, 34, 241, 999.0
+withdrawal ,  14 ,  242 ,  100.32
+deposit ,  0 ,  243 ,  0.5
+deposit,14,244,5.55
+withdrawal,33,245,20
+deposit ,  8 ,  246 ,  0.4
+withdrawal, 2, 247, 5
+withdrawal ,  6 ,  248 ,  5.5
+deposit ,  3 ,  249 ,  5
+deposit,25,250,5
+withdrawal ,  17 ,  251 ,  0.84
+withdrawal,7,252,5.20
+deposit ,  36 ,  253 ,  100.8646
+withdrawal, 34, 254, 20.4
+withdrawal, 35, 255, 1
+deposit ,  13 ,  256 ,  20
+deposit ,  17 ,  257 ,  100.4288
+deposit,6,258,999
+withdrawal,34,259,5
+withdrawal, 28, 260, 999.2
+deposit ,  37 ,  261 ,  1.3543
+withdrawal, 21, 262, 5.4
+deposit,24,263,20
+withdrawal, 9, 264, 5
+deposit,0,265,999.2172
+withdrawal,6,266,20.0497
+withdrawal, 27, 267, 5.6064
+deposit,29,268,0.1625
+withdrawal ,  0 ,  269 ,  0.1
+deposit ,  22 ,  270 ,  100.44
+withdrawal,15,271,100
+withdrawal,22,272,1
+withdrawal ,  20 ,  273 ,  20.56
+withdrawal,3,274,100.7124
+deposit ,  18 ,  275 ,  5.7
+withdrawal,33,276,1.09
+withdrawal,32,277,1.8897
+withdrawal ,  7 ,  278 ,  100.0354
+withdrawal ,  24 ,  279 ,  999.2862
+withdrawal ,  6 ,  280 ,  1.54
+withdrawal ,  29 ,  281 ,  999.77
+deposit,12,282,20.7218
+deposit, 36, 283, 20.4
+deposit,24,284,20
+withdrawal,11,285,20.61
+withdrawal,9,286,100.17
+deposit ,  25 ,  287 ,  999.3741
+withdrawal ,  34 ,  288 ,  1.6
+withdrawal ,  21 ,  289 ,  999
+withdrawal ,  35 ,  290 ,  1.2877
+withdrawal,32,291,1.7
+withdrawal,33,292,999
+deposit ,  29 ,  293 ,  0
+deposit ,  35 ,  294 ,  0
+withdrawal,15,295,0.03
+deposit, 26, 296, 1.9
+withdrawal ,  20 ,  297 ,  100.7351
+withdrawal,25,298,999.6
+deposit ,  17 ,  299 ,  5.24
+withdrawal ,  11 ,  300 ,  999.13
+deposit, 9, 301, 5.41
+deposit,17,302,100
+deposit,8,303,5.3
+deposit,37,304,100.3250
+withdrawal,15,305,100.2280
+deposit, 12, 306, 0.1
+withdrawal ,  3 ,  307 ,  0.6641
+deposit ,  8 ,  308 ,  100.9
+withdrawal ,  34 ,  309 ,  0.3952
+deposit ,  12 ,  310 ,  999.65
+withdrawal ,  11 ,  311 ,  1.4
+deposit,34,312,5.14
+deposit, 29, 313, 0
+withdrawal, 28, 314, 5
+withdrawal,20,315,1
+deposit ,  27 ,  316 ,  999.9
+withdrawal,32,317,100
+withdrawal,13,318,20.8
+withdrawal, 37, 319, 5
+withdrawal ,  36 ,  320 ,  20.7
+deposit ,  10 ,  321 ,  999.9
+withdrawal,17,322,999.6900
+deposit,6,323,999.2
+withdrawal, 29, 324, 0.8
+deposit, 34, 325, 5
+deposit,2,326,20.7
+withdrawal,38,327,100.3112
+deposit ,  12 ,  328 ,  1
+deposit, 3, 329, 20.0
+withdrawal ,  18 ,  330 ,  20
+withdrawal ,  36 ,  331 ,  20.1507
+withdrawal, 36, 332, 999.4936
+deposit,22,333,20.0804
+deposit ,  19 ,  334 ,  100.5
+withdrawal ,  35 ,  335 ,  5.10
+deposit ,  33 ,  336 ,  0
+deposit, 33, 337, 0.16
+deposit ,  23 ,  338 ,  100.05
+withdrawal,31,339,999.1372
+deposit,34,340,0.26
+deposit, 9, 341, 100
+deposit, 32, 342, 20.58
+withdrawal,38,343,5
+withdrawal, 15, 344, 5.65
+withdrawal,39,345,0.1
+withdrawal,17,346,20.1
+deposit, 16, 347, 1
+deposit,30,348,0.83
+withdrawal ,  13 ,  349 ,  100.12
+deposit,18,350,100
+deposit, 23, 351, 999
+withdrawal, 26, 352, 999
+withdrawal, 33, 353, 20.3
+deposit,37,354,1
+withdrawal, 29, 355, 1.09
+withdrawal,21,356,100.5
+withdrawal,0,357,0
+deposit, 35, 358, 0.0
+withdrawal,5,359,100
+withdrawal,12,360,1.72
+deposit, 32, 361, 5.5323
+withdrawal ,  4 ,  362 ,  1.9
+deposit, 39, 363, 5.9523
+withdrawal,23,364,0
+withdrawal, 36, 365, 999.70
+deposit,26,366,1.8425
+withdrawal, 38, 367, 100.9017
+withdrawal ,  36 ,  368 ,  20.9891
+deposit ,  17 ,  369 ,  999.85
+withdrawal ,  25 ,  370 ,  100.88
+deposit ,  0 ,  371 ,  100.0751
+deposit ,  22 ,  372 ,  1.8322
+deposit ,  30 ,  373 ,  5.2372
+withdrawal, 3, 374, 999.18
+withdrawal, 0, 375, 5
+deposit ,  0 ,  376 ,  5.55
+withdrawal, 3, 377, 1.13
+deposit,4,378,1.4821
+withdrawal, 14, 379, 0.29
+deposit ,  24 ,  380 ,  20.8624
+withdrawal, 4, 381, 1.6
+withdrawal,39,382,1.3
+withdrawal,24,383,1.24
+withdrawal ,  23 ,  384 ,  0.5034
+deposit,9,385,0.6074
+withdrawal, 32, 386, 20
+withdrawal, 18, 387, 100.4523
+deposit,19,388,0
+deposit, 38, 389, 999.4336
+deposit,14,390,0.1
+deposit, 3, 391, 0
+withdrawal,27,392,999
+deposit,2,393,100.55
+withdrawal,39,394,0.9
+deposit, 17, 395, 5.95
+withdrawal,11,396,1
+deposit, 35, 397, 999
+deposit, 26, 398, 0.0
+deposit,5,399,1.3
+deposit ,  6 ,  400 ,  0.5
+deposit,28,401,1
+withdrawal, 22, 402, 0
+deposit ,  14 ,  403 ,  999
+deposit ,  3 ,  404 ,  999
+withdrawal ,  14 ,  405 ,  5.4130
+withdrawal ,  2 ,  406 ,  999.4
+deposit, 22, 407, 20.6266
+deposit, 15, 408, 20.5
+withdrawal, 7, 409, 1.1184
+withdrawal ,  34 ,  410 ,  5.54
+deposit,23,411,5.5175
+withdrawal ,  32 ,  412 ,  0.6
+deposit ,  19 ,  413 ,  100.2
+deposit, 9, 414, 1
+withdrawal, 16, 415, 1.58
+deposit,30,416,5.1265
+deposit,22,417,20.1
+withdrawal ,  4 ,  418 ,  999.3060
+deposit ,  2 ,  419 ,  999.31
+withdrawal, 23, 420, 100.58
+deposit, 7, 421, 1
+withdrawal,39,422,999
+deposit, 19, 423, 5.9229
+deposit ,  3 ,  424 ,  1
+deposit,8,425,1.60
+deposit,14,426,0.5102
+withdrawal ,  28 ,  427 ,  100.8384
+deposit,22,428,1
+deposit ,  14 ,  429 ,  1.2
+deposit ,  31 ,  430 ,  5
+withdrawal,5,431,100.3
+deposit ,  12 ,  432 ,  100.5
+withdrawal, 1, 433, 1.5178
+withdrawal, 3, 434, 5.81
+deposit, 4, 435, 100.52
+withdrawal ,  36 ,  436 ,  0.78
+deposit, 4, 437, 5.10
+deposit ,  11 ,  438 ,  5.36
+deposit, 16, 439, 5.7988
+withdrawal,18,440,1
+deposit, 27, 441, 100.35
+deposit, 36, 442, 20.94
+withdrawal,11,443,5.23
+deposit,22,444,100.9
+deposit, 28, 445, 1.7
+deposit ,  15 ,  446 ,  0
+deposit,30,447,100.79
+withdrawal, 10, 448, 100.8145
+deposit,35,449,999.9211
+deposit ,  37 ,  450 ,  5.08
+withdrawal, 28, 451, 1.89
+withdrawal,28,452,5.3
+deposit ,  2 ,  453 ,  5.92
+withdrawal,11,454,100.8034
+deposit ,  14 ,  455 ,  100.0973
+withdrawal, 32, 456, 1.6558
+deposit, 16, 457, 1.27
+deposit, 39, 458, 100.5
+withdrawal, 27, 459, 20.75
+deposit,39,460,100.5
+deposit,9,461,999.01
+deposit ,  24 ,  462 ,  999.8
+withdrawal,28,463,20.8736
+deposit ,  13 ,  464 ,  0
+deposit ,  24 ,  465 ,  1.7264
+deposit ,  28 ,  466 ,  100
+withdrawal, 37, 467, 20.8000
+deposit ,  22 ,  468 ,  1.97
+deposit, 1, 469, 100
+withdrawal,35,470,1.73
+deposit ,  6 ,  471 ,  20.0881
+deposit,26,472,20
+deposit, 34, 473, 20.7
+deposit ,  22 ,  474 ,  1.3
+withdrawal ,  13 ,  475 ,  20
+withdrawal,27,476,0.7
+withdrawal,35,477,5.4589
+deposit,31,478,999.72
+withdrawal, 19, 479, 999.9522
+deposit ,  18 ,  480 ,  1.1643
+deposit,9,481,20
+deposit ,  20 ,  482 ,  20.91
+withdrawal,20,483,100.9704
+deposit ,  25 ,  484 ,  100.3
+deposit ,  12 ,  485 ,  100
+withdrawal, 39, 486, 0.5378
+withdrawal ,  22 ,  487 ,  5.5923
+deposit ,  18 ,  488 ,  1.5137
+withdrawal ,  24 ,  489 ,  999
+deposit ,  22 ,  490 ,  100.3
+deposit,39,491,5.6
+withdrawal ,  18 ,  492 ,  0
+withdrawal ,  5 ,  493 ,  20
+deposit ,  11 ,  494 ,  5.2363
+deposit ,  34 ,  495 ,  999.85
+withdrawal,13,496,1.2
+withdrawal,10,497,1.1963
+withdrawal,8,498,20.21
+withdrawal,20,499,100
+deposit ,  11 ,  500 ,  1.3850
+withdrawal,2,501,999.1
+deposit, 36, 502, 1.34
+withdrawal,17,503,999
+deposit ,  1 ,  504 ,  100.7
+withdrawal,13,505,999.00
+deposit, 33, 506, 1
+withdrawal, 7, 507, 20
+deposit, 36, 508, 100.79
+deposit,23,509,999.5716
+deposit,23,510,100.3
+deposit,15,511,1.0
+withdrawal,29,512,100
+deposit, 33, 513, 0.0726
+withdrawal, 17, 514, 20.2
+withdrawal, 23, 515, 20
+deposit,8,516,999.85
+withdrawal,22,517,0
+deposit, 9, 518, 0.5
+deposit,1,519,20.0438
+deposit ,  37 ,  520 ,  20.1504
+deposit, 32, 521, 0.2108
+withdrawal,34,522,20.3961
+deposit ,  20 ,  523 ,  20
+deposit,39,524,999
+deposit,6,525,1
+deposit, 27, 526, 1.14
+deposit,3,527,100.70
+deposit,2,528,999
+deposit, 39, 529, 20.7
+deposit,20,530,20
+deposit ,  11 ,  531 ,  999.7175
+deposit,37,532,1.5258
+withdrawal ,  26 ,  533 ,  999.9174
+deposit, 14, 534, 5
+withdrawal,31,535,0.58
+withdrawal ,  19 ,  536 ,  100.4
+deposit,8,537,20.0622
+deposit, 36, 538, 5.88
+deposit,0,539,100.33
+withdrawal ,  4 ,  540 ,  20
+withdrawal, 32, 541, 999.0354
+deposit, 20, 542, 100.9385
+deposit ,  31 ,  543 ,  100
+deposit, 3, 544, 100
+deposit, 33, 545, 5.3
+deposit,14,546,1.14
+withdrawal ,  36 ,  547 ,  20.4
+deposit, 15, 548, 0.97
+deposit, 1, 549, 20.4625
+deposit, 4, 550, 1
+withdrawal ,  27 ,  551 ,  20.58
+deposit, 9, 552, 1.3
+withdrawal,3,553,5.1097
+deposit ,  13 ,  554 ,  1.4
+withdrawal,33,555,20.1756
+withdrawal ,  39 ,  556 ,  0.77
+deposit,18,557,1.2175
+withdrawal, 24, 558, 20
+deposit,31,559,999.16
+withdrawal ,  27 ,  560 ,  1.84
+deposit, 15, 561, 20
+deposit,22,562,999.9744
+deposit, 26, 563, 0.6
+deposit,3,564,5.6367
+withdrawal, 12, 565, 100.4446
+withdrawal, 16, 566, 100.17
+withdrawal ,  9 ,  567 ,  100.88
+withdrawal,1,568,100.15
+deposit,6,569,5
+deposit,24,570,0.7
+withdrawal,35,571,20.8
+deposit, 24, 572, 0
+deposit ,  2 ,  573 ,  20.13
+withdrawal, 22, 574, 0
+withdrawal,37,575,5.58
+deposit, 30, 576, 100.58
+withdrawal,10,577,999.5
+deposit ,  14 ,  578 ,  1.35
+withdrawal,19,579,100.52
+withdrawal ,  30 ,  580 ,  5.3
+withdrawal ,  10 ,  581 ,  0.4253
+deposit ,  10 ,  582 ,  100.12
+deposit, 13, 583, 1.0633
+deposit,7,584,999.5
+withdrawal ,  18 ,  585 ,  100.73
+deposit ,  4 ,  586 ,  1.1963
+withdrawal, 35, 587, 20.0
+deposit ,  34 ,  588 ,  0
+deposit,13,589,100.99
+withdrawal ,  16 ,  590 ,  5.43
+deposit,0,591,999
+deposit,20,592,20
+deposit ,  7 ,  593 ,  1.0
+withdrawal ,  8 ,  594 ,  100
+deposit, 1, 595, 100.3725
+deposit,34,596,0.3
+deposit,8,597,5
+deposit,16,598,1
+deposit, 22, 599, 5.8893
+withdrawal, 33, 600, 100.8737
