@@ -12,7 +12,7 @@ fn text(bytes: Vec<u8>) -> String {
     String::from_utf8(bytes).unwrap()
 }
 
-/// Each folder in tests/data/cases holds an input.csv and the expected.csv written by hand.
+/// Each folder in tests/data/cases holds an input.csv and the expected.csv
 #[test]
 fn every_case_prints_its_expected_balances() {
     let mut cases = 0;

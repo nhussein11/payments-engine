@@ -69,10 +69,10 @@ impl Engine {
     pub fn apply(&mut self, transaction: Transaction) -> Result<(), Rejection> {
         let Transaction { client, tx, action } = transaction;
         let account = self.accounts.entry(client).or_default();
-        let deposit = self.deposits.get_mut(&tx);
         if account.locked {
             return Err(Rejection::AccountLocked);
         }
+        let deposit = self.deposits.get_mut(&tx);
 
         match action {
             Action::Deposit(amount) => {

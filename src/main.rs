@@ -20,7 +20,7 @@ struct Row<'a> {
     client: u16,
     tx: u32,
     // Text, because the csv crate passes decimals through f64 and loses digits.
-    // Default, because dispute rows may omit the amount and its comma.
+    // Default, because disputes, resolves, and chargebacks may omit the amount and its comma.
     #[serde(default)]
     amount: Option<&'a str>,
 }
@@ -52,7 +52,7 @@ fn run() -> Result<(), Box<dyn Error>> {
         .ok_or("usage: payments-engine <transactions.csv>")?;
     let mut reader = csv::ReaderBuilder::new()
         .trim(csv::Trim::All)
-        // Disputes and resolves may omit the empty amount and its comma.
+        // Allows rows with three fields: see `Row::amount`.
         .flexible(true)
         .from_path(path)?;
     if !reader.headers()?.iter().eq(HEADER) {
