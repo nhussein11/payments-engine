@@ -52,6 +52,18 @@ fn reports_each_skipped_row() {
 }
 
 #[test]
+fn wrong_header_fails_without_output() {
+    let output = run("tests/data/wrong_header.csv");
+
+    assert!(!output.status.success());
+    assert!(output.stdout.is_empty());
+    assert_eq!(
+        text(output.stderr),
+        "error: the header must be type,client,tx,amount\n"
+    );
+}
+
+#[test]
 fn missing_file_fails_without_output() {
     let output = run("tests/data/missing.csv");
 

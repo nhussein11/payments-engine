@@ -10,7 +10,7 @@ cargo run -- transactions.csv > accounts.csv
 cargo test
 ```
 
-Messages about skipped rows and rejected transactions go to stderr, so stdout holds only the CSV. Errors that stop the program (a missing file, a failed read) print `error: ...`, print no balances, and exit with code 1.
+Messages about skipped rows and rejected transactions go to stderr, so stdout holds only the CSV. Errors that stop the program (a missing file, a failed read, a header other than `type,client,tx,amount`) print `error: ...`, print no balances, and exit with code 1.
 
 ## Assumptions
 
@@ -21,7 +21,7 @@ Messages about skipped rows and rejected transactions go to stderr, so stdout ho
 - A deposit that reuses the ID of a stored deposit is rejected. Withdrawal IDs are not stored, so duplicates among them are not detected.
 - Rows with a parse error, a missing or negative amount, more than four decimal places, or too many fields are skipped. The amount column of a dispute, resolve, or chargeback is ignored.
 - Every valid row creates the client's account, even if the transaction is rejected.
-- Column names and transaction types are case-sensitive.
+- The header must be `type,client,tx,amount`, and transaction types are lowercase.
 
 ## How I know it is correct
 

@@ -11,6 +11,7 @@ use serde::Deserialize;
 use engine::{Action, Engine, Transaction};
 
 const DECIMAL_PLACES: u32 = 4;
+const HEADER: [&str; 4] = ["type", "client", "tx", "amount"];
 
 #[derive(Deserialize)]
 struct Row<'a> {
@@ -19,6 +20,8 @@ struct Row<'a> {
     client: u16,
     tx: u32,
     // Text, because the csv crate passes decimals through f64 and loses digits.
+    // Default, because dispute rows may omit the amount and its comma.
+    #[serde(default)]
     amount: Option<&'a str>,
 }
 
@@ -52,7 +55,9 @@ fn run() -> Result<(), Box<dyn Error>> {
         // Disputes and resolves may omit the empty amount and its comma.
         .flexible(true)
         .from_path(path)?;
-    let headers = reader.headers()?.clone();
+    if !reader.headers()?.iter().eq(HEADER) {
+        return Err(format!("the header must be {}", HEADER.join(",")).into());
+    }
 
     let mut engine = Engine::default();
     let mut record = StringRecord::new();
@@ -66,7 +71,7 @@ fn run() -> Result<(), Box<dyn Error>> {
                 continue;
             }
         }
-        match parse_transaction(&record, &headers) {
+        match parse_transaction(&record) {
             Err(error) => eprintln!("row {row} skipped: {error}"),
             Ok(transaction) => {
                 let tx = transaction.tx;
@@ -81,14 +86,11 @@ fn run() -> Result<(), Box<dyn Error>> {
     Ok(())
 }
 
-fn parse_transaction(
-    record: &StringRecord,
-    headers: &StringRecord,
-) -> Result<Transaction, Box<dyn Error>> {
-    if record.len() > headers.len() {
+fn parse_transaction(record: &StringRecord) -> Result<Transaction, Box<dyn Error>> {
+    if record.len() > HEADER.len() {
         return Err("too many fields".into());
     }
-    let row: Row = record.deserialize(Some(headers))?;
+    let row: Row = record.deserialize(None)?;
     let amount = || row.amount.and_then(parse_amount).ok_or("invalid amount");
     let action = match row.kind {
         Kind::Deposit => Action::Deposit(amount()?),
@@ -151,8 +153,7 @@ mod tests {
 
     #[test]
     fn checks_the_number_of_fields() {
-        let headers = StringRecord::from(vec!["type", "client", "tx", "amount"]);
-        let is_valid = |fields| parse_transaction(&StringRecord::from(fields), &headers).is_ok();
+        let is_valid = |fields| parse_transaction(&StringRecord::from(fields)).is_ok();
 
         assert!(is_valid(vec!["dispute", "1", "1"]));
         assert!(is_valid(vec!["dispute", "1", "1", ""]));
