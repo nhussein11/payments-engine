@@ -1,0 +1,36 @@
+# payments-engine
+
+A toy payments engine. It reads transactions from a CSV file, applies them to client accounts, and writes the final balances as CSV to stdout.
+
+## Build, run, test
+
+```bash
+cargo build --release
+cargo run -- transactions.csv > accounts.csv
+cargo test
+```
+
+Messages about skipped rows and rejected transactions go to stderr, so stdout holds only the CSV. Errors that stop the program (a missing file, a failed read) print `error: ...`, print no balances, and exit with code 1.
+
+## Assumptions
+
+- Only deposits can be disputed. A dispute on a withdrawal is rejected.
+- A dispute holds the full deposit amount, even if the client already spent it. `available` can then be negative: the client owes that money.
+- A dispute, resolve, or chargeback is rejected if the deposit does not exist, belongs to another client, or is in the wrong state. A resolved deposit can be disputed again.
+- A chargeback locks the account. A locked account rejects every later transaction, including resolves and chargebacks of other open disputes.
+- A deposit that reuses the ID of a stored deposit is rejected. Withdrawal IDs are not stored, so duplicates among them are not detected.
+- Rows with a parse error, a missing or negative amount, more than four decimal places, or too many fields are skipped. The amount column of a dispute, resolve, or chargeback is ignored.
+- Every valid row creates the client's account, even if the transaction is rejected.
+- Column names and transaction types are case-sensitive.
+
+## How I know it is correct
+
+- Unit tests in `src/engine.rs` apply short transaction sequences to the engine and check balances and rejections: double disputes, disputes from another client, disputes on withdrawals, negative balances, and locked accounts.
+- Unit tests in `src/main.rs` cover amount parsing and the number of fields.
+- `tests/cli.rs` runs the binary on each case in `tests/data/cases/` and compares stdout with the `expected.csv` written by hand. Other tests check stderr and the exit code.
+- I broke the rules on purpose in 12 ways. The unit tests and the cases each caught all 12.
+- Amounts are integers in units of 0.0001, so arithmetic is exact. Amounts are `u64`, so a negative amount cannot reach the engine. Balances are `i128`, and they cannot overflow: at most 2^32 unique deposits of less than 2^64 units each sum to less than 2^96.
+
+## AI disclosure
+
+I built this with Claude Code (Claude Opus 5.5). Claude explained the problem, questioned my decisions, and wrote the code one requirement at a time, after I made each decision and explained the code back. Claude and OpenAI Codex reviewed the design and the final code in read-only mode. The full transcripts are provided separately.
